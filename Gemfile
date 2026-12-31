@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 gem 'rake', '~> 12.3', '>= 12.3.1'
 gem 'rack', '>= 2.0.6'
-gem 'puma', '~> 7.2', '>= 7.2.1'
+gem 'puma', '~> 7.2'
 gem 'sinatra', '~> 4.2'
 gem 'sinatra-contrib', '~> 4.2'
 gem 'sinatra-activerecord', '~> 2.0', '>= 2.0.23'
